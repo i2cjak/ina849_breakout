@@ -1,0 +1,16 @@
+Ref,Val,Package,PosX,PosY,Rot,Side
+"C1","1uF","C_0603_1608Metric",1.337500,2.600000,180.000000,top
+"C2","10nF","C_0603_1608Metric",5.500000,-0.050000,90.000000,top
+"H1","MountingHole","MountingHole_3.2mm_M3_DIN965_Pad_TopBottom",13.970000,8.890000,0.000000,top
+"H2","MountingHole","MountingHole_3.2mm_M3_DIN965_Pad_TopBottom",13.970000,-8.890000,0.000000,top
+"H3","MountingHole","MountingHole_3.2mm_M3_DIN965_Pad_TopBottom",-13.970000,-8.890000,0.000000,top
+"H4","MountingHole","MountingHole_3.2mm_M3_DIN965_Pad_TopBottom",-13.970000,8.890000,0.000000,top
+"J1","Conn_01x03","TerminalBlock_Xinya_XY308-2.54-3P_1x03_P2.54mm_Horizontal",-13.970000,2.540000,-90.000000,top
+"J2","Conn_01x03","TerminalBlock_Xinya_XY308-2.54-3P_1x03_P2.54mm_Horizontal",13.122500,-2.540000,90.000000,top
+"J3","Conn_01x03","PinHeader_1x03_P2.54mm_Vertical",-2.540000,-8.890000,90.000000,top
+"J4","Conn_01x03","PinHeader_1x03_P2.54mm_Vertical",-2.540000,8.890000,90.000000,top
+"R1","10MR","R_0603_1608Metric",-4.000000,-3.100000,-90.000000,top
+"R2","1.6kR","R_0603_1608Metric",4.000000,0.000000,90.000000,top
+"R3","10MR","R_0603_1608Metric",-4.000000,3.100000,90.000000,top
+"R4","24.1R","R_0603_1608Metric",-4.000000,0.000000,-90.000000,top
+"U1","INA849DGK","VSSOP-8_3x3mm_P0.65mm",0.000000,0.000000,0.000000,top
